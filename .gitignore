@@ -1,0 +1,14 @@
+# 忽略自动生成的网页目录
+public/
+
+# 忽略 Python 编译缓存
+__pycache__/
+*.pyc
+
+# 忽略虚拟环境文件夹 (如果你创建了的话)
+venv/
+.venv/
+env/
+
+# 忽略系统文件
+.DS_Store
